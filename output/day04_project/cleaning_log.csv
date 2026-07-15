@@ -1,0 +1,13 @@
+﻿处理步骤,处理规则,处理前记录数,处理后记录数,影响记录数
+填充缺失值-Tenure,使用全局中位数填补数值缺失，不分组,5630,5630,264
+填充缺失值-WarehouseToHome,使用全局中位数填补数值缺失，不分组,5630,5630,251
+填充缺失值-HourSpendOnApp,使用全局中位数填补数值缺失，不分组,5630,5630,255
+填充缺失值-OrderAmountHikeFromlastYear,使用全局中位数填补数值缺失，不分组,5630,5630,265
+填充缺失值-CouponUsed,使用全局中位数填补数值缺失，不分组,5630,5630,256
+填充缺失值-OrderCount,使用全局中位数填补数值缺失，不分组,5630,5630,258
+填充缺失值-DaySinceLastOrder,使用全局中位数填补数值缺失，不分组,5630,5630,307
+类别统一-PreferredLoginDevice:Phone→Mobile Phone,同义类别合并，统一业务名称,5630,5630,1231
+类别统一-PreferredPaymentMode:COD→Cash on Delivery,同义类别合并，统一业务名称,5630,5630,365
+类别统一-PreferredPaymentMode:CC→Credit Card,同义类别合并，统一业务名称,5630,5630,273
+类别统一-PreferedOrderCat:Mobile→Mobile Phone,同义类别合并，统一业务名称,5630,5630,809
+数据类型转换,Churn、Complain转为整数型,5630,5630,0

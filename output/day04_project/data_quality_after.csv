@@ -9,7 +9,7 @@ PreferredPaymentMode,object,0,0.0,5
 Gender,object,0,0.0,2
 HourSpendOnApp,float64,0,0.0,6
 NumberOfDeviceRegistered,int64,0,0.0,6
-PreferedOrderCat,object,0,0.0,6
+PreferedOrderCat,object,0,0.0,5
 SatisfactionScore,int64,0,0.0,5
 MaritalStatus,object,0,0.0,3
 NumberOfAddress,int64,0,0.0,15
@@ -19,5 +19,5 @@ CouponUsed,float64,0,0.0,17
 OrderCount,float64,0,0.0,16
 DaySinceLastOrder,float64,0,0.0,22
 CashbackAmount,float64,0,0.0,2586
-TenureGroup,category,508,9.02,4
+TenureGroup,object,0,0.0,4
 IsMobileLogin,int64,0,0.0,2
